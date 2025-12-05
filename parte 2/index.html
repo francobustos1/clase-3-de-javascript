@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarea de Eventos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    input, button, select {
+      margin: 8px 0;
+      padding: 5px;
+    }
+    #mover {
+      display: inline-block;
+      background-color: lightblue;
+      padding: 10px;
+      margin-top: 10px;
+      position: relative;
+      transition: transform 0.3s;
+    }
+    #toggleElemento {
+      background-color: lightcoral;
+      padding: 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Eventos en JavaScript</h1>
+
+  <!-- 1️⃣ Botón que muestra mensaje en consola -->
+  <button id="btnConsola">Mostrar mensaje en consola</button>
+
+  <!-- 2️⃣ Campo de texto que cambia color al escribir -->
+  <input type="text" id="campoColor" placeholder="Escribe algo..." />
+
+  <!-- 3️⃣ Contador -->
+  <div>
+    <button id="btnContador">Aumentar contador</button>
+    <span id="contador">0</span>
+  </div>
+
+  <!-- 4️⃣ Formulario que muestra error si campo vacío -->
+  <form id="formularioVacio">
+    <input type="text" id="campoObligatorio" placeholder="Campo obligatorio" />
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- 5️⃣ Elemento que cambia posición al pasar el ratón -->
+  <div id="mover">Pasa el ratón por aquí</div>
+
+  <!-- 6️⃣ Detectar tecla presionada -->
+  <p>Presiona una tecla y revisa la consola.</p>
+
+  <!-- 7️⃣ Botón toggle -->
+  <button id="btnToggle">Mostrar/Ocultar elemento</button>
+  <div id="toggleElemento">Elemento visible</div>
+
+  <!-- 8️⃣ Dropdown que actualiza un párrafo -->
+  <select id="selector">
+    <option value="">Selecciona una opción</option>
+    <option value="Opción 1">Opción 1</option>
+    <option value="Opción 2">Opción 2</option>
+    <option value="Opción 3">Opción 3</option>
+  </select>
+  <p id="textoSeleccion">Tu selección aparecerá aquí.</p>
+
+  <!-- 9️⃣ Formulario con validación de email -->
+  <form id="formEmail">
+    <input type="email" id="email" placeholder="Ingresa tu correo" required />
+    <button type="submit">Enviar Email</button>
+  </form>
+
+  <!-- 🔟 Botón que cambia su texto -->
+  <button id="btnCambiarTexto">Haz clic para cambiarme</button>
+
+  <!-- 🔗 Enlace al script -->
+  <script src="script.js"></script>
+</body>
+</html>
